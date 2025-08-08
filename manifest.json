@@ -1,0 +1,24 @@
+{
+  "name": "Skew-chart!",
+  "description": "definitely not a trojan horse:)",
+  "version": "0.0.3",
+  "manifest_version": 3,
+  "action": {
+    "default_title": "Open sidebar"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ]
+}

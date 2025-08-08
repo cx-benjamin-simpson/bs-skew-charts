@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skew (Last 24h)</title>
+    <style>
+      html, body {
+        height: 100%;
+        margin: 0;
+        background: #0b0e11;
+        color: #e5e7eb;
+      }
+      #wrap {
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+      }
+      header {
+        padding: 8px 10px;
+        font: 600 12px/1.2 system-ui, Segoe UI, Roboto, Arial;
+        color: #cbd5e1;
+        border-bottom: 1px solid #1f2937;
+      }
+      #chartWrap {
+        flex: 1;
+        min-height: 0;
+      }
+      #chart {
+        width: 100% !important;
+        height: 100% !important;
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="wrap">
+      <header>Skew (last 24h)</header>
+      <div id="chartWrap">
+        <canvas id="chart"></canvas>
+      </div>
+    </div>
+
+    <!-- Local Chart.js build (place chart.umd.js in lib/) -->
+    <script src="lib/chart.umd.js"></script>
+    <script src="sidepanel.js"></script>
+  </body>
+</html>
